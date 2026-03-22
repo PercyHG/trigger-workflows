@@ -1,0 +1,22 @@
+{
+  "name": "trigger-workflows",
+  "version": "1.0.0",
+  "description": "Trigger.dev v3 workflows with TypeScript",
+  "type": "module",
+  "scripts": {
+    "dev": "npx trigger.dev@latest dev",
+    "deploy": "npx trigger.dev@latest deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@trigger.dev/sdk": "4.4.3",
+    "axios": "^1.13.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  },
+  "trigger.dev": {
+    "endpointId": "trigger-workflows"
+  }
+}
